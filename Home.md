@@ -19,3 +19,15 @@ The major objectives of this project are as follows:
 - To learn, how complex scalable systems are designed, built, and scaled upon need
 - To build a proof of concept for parallel processing & supercomputing
 
+## Resources Required
+
+| SI No| Requirement | Quantity |
+| --- | --- | --- |
+| 1 | Raspberry Pi 4 (Model B) | 6 |
+| 2 | 5.0V 3.0A Charger | 6 |
+| 3 | 16 PORT Network Switch | 1 |
+| 4 | CAT-6 Patch Cables | 6 |
+| 5 | Rack Mount Case | 1 |
+| 6 | Micro SD Cards | 6 |
+| 7 | 512 GB External HDD | 1 |
+| 8 | HDD to USB 3.0 Connector | 1 |
